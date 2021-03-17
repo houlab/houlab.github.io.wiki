@@ -1,3 +1,5 @@
+My ORCID: https://orcid.org/0000-0001-6394-6467
+
 Papers:
 
 Shangguo Hou, Jack Exell, Kevin Welsher. Real-time 3D Single Molecule Tracking. Nature Communications, 2020, 11, 3607 (Reported by Duke Research) (PDF)
@@ -12,6 +14,7 @@ Jiancong Du†, Suhui Deng†, Shangguo Hou†, Lingling Qiao, Jianfang Chen, Qi
 Shangguo Hou, Kun Wang, Lihua Wang, Qing Huang, Suhui Deng. The principle and the application of time gating in nanoscopy. SCIENTIA SINICA Chimica, 2015, 45, 1206-1213
 Shaopeng Wang, Suhui Deng, Xiaoqing Cai, Shangguo Hou, Jiajun Li, Zhaoshuai Gao, Jiang Li, Lihua Wang, Chunhai Fan. Superresolution imaging of telomeres with continuous wave stimulated emission depletion (STED) microscope. SCIENCE CHINA Chemistry, 2016, 59, 151991524
 Sisi Jia, Le Liang, Shangguo Hou, Suhui Deng, Huajie Liu, Qing Huang, Chumhai Fan. Study on the imaging of subcellular organelles with superresolution microscopy. Journal of Radiation Research and Radiation Processing, 2014, 32, 40101-040101
+
 Patents
 
 Shangguo Hou, Suhui Deng, Ya Cheng, Qing Huang and Chunhai Fan. Saturated resonance energy transfer super-resolution probe and preparation method and application thereof. CN 106290988 A
